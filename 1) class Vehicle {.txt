@@ -1,0 +1,190 @@
+1) class Vehicle {
+    void start() {
+        System.out.println("Start the vehicle");
+    }
+}
+
+class Car extends Vehicle {
+    void drive() {
+        System.out.println("Driving the vehicle");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.start();   // Inherited method
+        c.drive();   // Car class method
+    }
+}
+2)class employee {
+    void work() {
+        System.out.println("employee is working");
+    }
+}
+
+class developer extends employee {
+    void  code() {
+        System.out.println("Developer is coding ");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        developer d = new developer();
+        d.work();   // Inherited method
+        d.code();   // Car class method
+    }
+}
+3) class Vehicle {
+    void start() {
+        System.out.println("Start the vehicle");
+    }
+}
+
+class Car extends Vehicle {
+    void drive() {
+        System.out.println("Driving the vehicle");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.start();   // Inherited method
+        c.drive();   // Car class method
+    }
+}
+4)class Animal {
+    void eat() {
+        System.out.println("Animal is eating");
+    }
+}
+
+class Mam extends Animal {
+    void walk() {
+        System.out.println("Mammal is walking");
+    }
+}
+
+class Dog extends Mam {
+    void bark() {
+        System.out.println("Dog is barking");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Dog d = new Dog();
+
+        d.eat();
+        d.walk();
+        d.bark();
+    }
+}
+5)class Grandfather {
+    void land() {
+        System.out.println("Land Property");
+    }
+}
+
+class father extends Grandfather {
+    void house() {
+        System.out.println("House Property");
+    }
+}
+
+class son extends father {
+    void car() {
+        System.out.println("Car Property");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        son c = new son();
+
+        c.land();
+        c.house();
+        c.car();
+    }
+}
+6)class Shape {
+    void draw() {
+        System.out.println("Drawing shape");
+    }
+}
+
+class Circle extends Shape {
+    void area() {
+        System.out.println("Circle Area");
+    }
+}
+
+class Square extends Shape {
+    void area() {
+        System.out.println("Square Area");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Circle c = new Circle();
+        c.draw();
+        c.area();
+
+        Square s = new Square();
+        s.draw();
+        s.area();
+    }
+}
+
+
+7)import java.util.Scanner;
+class Shape {
+    String shape;
+   void showName(){
+       System.out. println("Name:"+shape);
+   }
+    void draw() {
+        System.out.println("Drawing shape");
+    }
+}
+
+class Circle extends Shape {
+   void inputdata(){
+       Scanner sc=new Scanner(System.in);
+       System.out.println("Enter a shape name:");
+       String shape=sc.nextLine();
+   }
+    void area() {
+        System.out.println("Circle Area");
+    }
+}
+
+class Square extends Shape {
+     void inputdata(){
+       Scanner sc=new Scanner(System.in);
+       System.out.println("Enter a shape name:");
+       String shape=sc.nextLine();
+   }
+    
+    void area() {
+        System.out.println("Square Area");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Circle c = new Circle();
+        c.inputdata();
+        c.draw();
+        c.area();
+
+        Square s = new Square();
+        s.draw();
+        s.area();
+    }
+}
